@@ -1,0 +1,36 @@
+# Python 虚拟环境与数据集（体积大，不入库）
+.venv/
+venv/
+env/
+data/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# 训练产物（权重、日志、图片）
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.h5
+loss.pdf
+loss-plot*.pdf
+*.log
+
+# 系统杂项
+Thumbs.db
+desktop.ini
+.DS_Store
