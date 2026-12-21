@@ -35,6 +35,10 @@ Deep-Learning/
 
 ---
 
+## 许可范围
+
+本仓库中由我独立编写的代码和原创学习笔记采用 [MITNC-1.0（MIT + NO CLAUDE）](LICENSE)。书籍配套代码、上游示例和其他第三方资料沿用原作者的许可证。
+
 ## 🔖 关于 `LLMs-from-scratch/` 的声明
 
 该目录是 **[rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch)
